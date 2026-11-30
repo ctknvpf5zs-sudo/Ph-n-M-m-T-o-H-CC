@@ -1,2 +1,2 @@
-# Ph-n-M-m-T-o-H-CC
+# Phan Mem HDTD CC
 Phát triển bởi KHƯT2 - BIDV Hà Nội
